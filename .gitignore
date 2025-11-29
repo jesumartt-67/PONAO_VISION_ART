@@ -1,36 +1,20 @@
-# ==========================================================
-# 1. DEPENDENCIAS Y ENTORNO VIRTUAL (CRUCIALES PARA EXCLUIR)
-# ==========================================================
-# Excluye la carpeta del entorno virtual de Python
-# Le indica a Git que ignore cualquier directorio (y su contenido) llamado venv en cualquier nivel del proyecto.
-# Le indica a Git que ignore cualquier directorio (y su contenido) llamado .venv (con el punto inicial).
-venv/
+# Entorno Virtual Python
 .venv/
-
-# Archivos compilados, caché y de ambiente
-__pycache__/
+venv/
 *.pyc
-*.pyd
-*.so
 
-# ==========================================================
-# 2. ARCHIVOS DE SISTEMA OPERATIVO Y GLOBALES
-# ==========================================================
-# macOS / OS X
+# Directorios de PyTorch/YOLOv5 (salidas de entrenamiento)
+runs/
+/models/*.pt # Esto ignora custom_best.pt
+
+# Logs y Caches
+__pycache__/
+*.log
 .DS_Store
 
-# Windows
-Thumbs.db
-
-# ==========================================================
-# 3. ARCHIVOS DE EDITOR/IDE (VS CODE)
-# ==========================================================
-# Directorio para la configuración de VS Code.
-# Se recomienda subir solo la configuración de workspace (settings.json),
-# pero si quieres ignorar todo, puedes usar: .vscode/
+# Archivos de la IDE (VS Code)
 .vscode/
 
-# Ignorar logs, builds y resultados de pruebas
-/build
-/dist
-/logs
+# Si tu dataset es grande, descomenta estas líneas
+# data/images/
+# data/labels/
